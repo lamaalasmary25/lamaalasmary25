@@ -4,7 +4,7 @@
 
 ### Computer Science Student · Umm Al-Qura University
 
-<a href="https://www.linkedin.com/in/lama-alasmary"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:lamaalasmary75@gmail.com"><img src="https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/lamaalasmary25"><img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/lama-alasmary"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn" /></a><a href="mailto:lamaalasmary75@gmail.com"><img src="https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a><a href="https://github.com/lamaalasmary25"><img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/>
 
@@ -60,14 +60,36 @@ Interested in **Software Development**, **Artificial Intelligence**, and **Data 
 
 ### 🔹 Featured Projects
 
-- [**Liaqati**](https://github.com/lamaalasmary25/Liaqati) — `Java` `Spring Boot` `Thymeleaf`<br/>
-  Fitness and workout tracking web application with warm-up routing and logging views.
-
-- [**MOCHELO**](https://github.com/lamaalasmary25/MOCHELO) — `PHP` `MySQL` `HTML/CSS`<br/>
-  E-commerce storefront for matcha and desserts featuring cart and customer orders dashboard.
-
-- [**Student Information System**](https://github.com/lamaalasmary25/Student-Information-System) — `Java` `OOP`<br/>
-  Console-based academic records manager implementing grades, mentors, and file handling.
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Stack</th>
+      <th align="left">Overview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/lamaalasmary25/Liaqati"><strong>Liaqati</strong></a></td>
+      <td>Java · Spring Boot · Thymeleaf</td>
+      <td>Fitness and workout tracking web application with warm-up routing and logging views.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/lamaalasmary25/MOCHELO"><strong>MOCHELO</strong></a></td>
+      <td>PHP · MySQL · HTML/CSS</td>
+      <td>E-commerce storefront for matcha and desserts featuring cart and customer orders dashboard.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/lamaalasmary25/Student-Information-System"><strong>Student Information System</strong></a></td>
+      <td>Java · OOP</td>
+      <td>Console-based academic records manager implementing grades, mentors, and file handling.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
