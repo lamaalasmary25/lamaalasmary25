@@ -4,29 +4,21 @@
 
 ### Computer Science Student · Umm Al-Qura University
 
-<a href="https://www.linkedin.com/in/lama-alasmary">
-  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="mailto:lamaalasmary75@gmail.com">
-  <img src="https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/lamaalasmary25">
-  <img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<a href="https://www.linkedin.com/in/lama-alasmary"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:lamaalasmary75@gmail.com"><img src="https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/lamaalasmary25"><img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/>
 
 Building practical software and web applications while exploring new technologies.<br/>
-Interested in **Software Development**, **Artificial Intelligence** and **Data Analysis**.
+Interested in **Software Development**, **Artificial Intelligence**, and **Data Analysis**.
 
 </div>
 
 ---
 
-### 🟦 Block Grid
+### 🟦 Block
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lamaalasmary25/lamaalasmary25/main/block.svg" alt="Blue Block Blast Animation" width="100%" />
+  <img src="https://raw.githubusercontent.com/lamaalasmary25/lamaalasmary25/main/block.svg" alt="Blue Block Animation" width="100%" />
 </div>
 
 ---
@@ -68,11 +60,14 @@ Interested in **Software Development**, **Artificial Intelligence** and **Data A
 
 ### 🔹 Featured Projects
 
-| Project | Stack | Overview |
-| :--- | :--- | :--- |
-| [**Liaqati**](https://github.com/lamaalasmary25/Liaqati) | Java · Spring Boot · Thymeleaf | Fitness and workout tracking web application with warm-up routing and logging views. |
-| [**MOCHELO**](https://github.com/lamaalasmary25/MOCHELO) | PHP · MySQL · HTML/CSS | E-commerce storefront for matcha and desserts featuring cart and customer orders dashboard. |
-| [**Student Information System**](https://github.com/lamaalasmary25/Student-Information-System) | Java · OOP | Console-based academic records manager implementing grades, mentors and file handling. |
+- [**Liaqati**](https://github.com/lamaalasmary25/Liaqati) — `Java` `Spring Boot` `Thymeleaf`<br/>
+  Fitness and workout tracking web application with warm-up routing and logging views.
+
+- [**MOCHELO**](https://github.com/lamaalasmary25/MOCHELO) — `PHP` `MySQL` `HTML/CSS`<br/>
+  E-commerce storefront for matcha and desserts featuring cart and customer orders dashboard.
+
+- [**Student Information System**](https://github.com/lamaalasmary25/Student-Information-System) — `Java` `OOP`<br/>
+  Console-based academic records manager implementing grades, mentors, and file handling.
 
 ---
 
