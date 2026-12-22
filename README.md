@@ -17,7 +17,7 @@
 <br/>
 
 Building practical software and web applications with clean structure and reliable logic.<br/>
-Interested in **Software Development**, **Artificial Intelligence**, and **Data Analysis**.
+Interested in **Software Development**, **Artificial Intelligence** and **Data Analysis**.
 
 </div>
 
@@ -72,7 +72,7 @@ Interested in **Software Development**, **Artificial Intelligence**, and **Data 
 | :--- | :--- | :--- |
 | [**Liaqati**](https://github.com/lamaalasmary25/Liaqati) | Java · Spring Boot · Thymeleaf | Fitness and workout tracking web application with warm-up routing and logging views. |
 | [**MOCHELO**](https://github.com/lamaalasmary25/MOCHELO) | PHP · MySQL · HTML/CSS | E-commerce storefront for matcha and desserts featuring cart and customer orders dashboard. |
-| [**Student Information System**](https://github.com/lamaalasmary25/Student-Information-System) | Java · OOP | Console-based academic records manager implementing grades, mentors, and file handling. |
+| [**Student Information System**](https://github.com/lamaalasmary25/Student-Information-System) | Java · OOP | Console-based academic records manager implementing grades, mentors and file handling. |
 
 ---
 
