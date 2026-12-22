@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/lama-alasmary"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:lamaalasmary75@gmail.com"><img src="https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/lamaalasmary25"><img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 Building practical software and web applications while exploring new technologies.<br/>
-Interested in **Software Development**, **Web Development **, and **Database Systems**.
+Interested in **Software Development**, **Web Development**, and **Database Systems**.
 
 </div>
 
