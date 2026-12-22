@@ -16,14 +16,14 @@
 
 <br/>
 
-Building practical software and web applications with clean structure and reliable logic.<br/>
+Building practical software and web applications while exploring new technologies.<br/>
 Interested in **Software Development**, **Artificial Intelligence** and **Data Analysis**.
 
 </div>
 
 ---
 
-### 🟦 Block Blast Grid
+### 🟦 Block Grid
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/lamaalasmary25/lamaalasmary25/main/block.svg" alt="Blue Block Blast Animation" width="100%" />
