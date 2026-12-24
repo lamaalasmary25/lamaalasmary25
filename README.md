@@ -28,7 +28,6 @@ Interested in **Software Development**, **Web Development** and **Database Syste
 ![Java](https://img.shields.io/badge/Java-172554?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-60A5FA?style=flat-square&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-172554?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-60A5FA?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-172554?style=flat-square)
@@ -37,14 +36,14 @@ Interested in **Software Development**, **Web Development** and **Database Syste
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-172554?style=flat-square&logo=springboot&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-2563EB?style=flat-square&logo=thymeleaf&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-60A5FA?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-60A5FA?style=flat-square&logo=bootstrap&logoColor=white)
 
 **Core CS**
 
 ![MySQL](https://img.shields.io/badge/MySQL-172554?style=flat-square&logo=mysql&logoColor=white)
 ![Database Design](https://img.shields.io/badge/Database%20Design-2563EB?style=flat-square)
 ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-60A5FA?style=flat-square)
-![Software Engineering](https://img.shields.io/badge/Software%20Engineering-172554?style=flat-square)
+![UML Diagrams](https://img.shields.io/badge/UML%20Diagrams-2563EB?style=flat-square)
 
 **Tools & Environments**
 
